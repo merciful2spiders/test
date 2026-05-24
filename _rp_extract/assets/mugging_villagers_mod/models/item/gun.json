@@ -1,0 +1,7 @@
+{
+  "parent": "mugging_villagers_mod:custom/gun",
+  "textures": {
+    "1": "mugging_villagers_mod:block/guntexture",
+    "particle": "mugging_villagers_mod:item/temp_gun"
+  }
+}

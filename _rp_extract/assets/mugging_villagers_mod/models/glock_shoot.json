@@ -1,0 +1,39 @@
+{
+	"parent": "item/nuggetweapons/bows/guns/new_pistol/glock/glock",
+	"display": {
+		"thirdperson_righthand": {
+			"translation": [-0.5, 3, -6]
+		},
+		"thirdperson_lefthand": {
+			"translation": [-0.5, 3, -6]
+		},
+		"firstperson_righthand": {
+			"rotation": [21.11, -1.15, 8.32],
+			"translation": [1.5, 4.5, -1.5],
+			"scale": [0.5, 0.5, 0.5]
+		},
+		"firstperson_lefthand": {
+			"rotation": [23.35, 17.39, 4.1],
+			"translation": [3, 4.5, -1],
+			"scale": [0.5, 0.5, 0.5]
+		},
+		"ground": {
+			"translation": [0.25, 5.75, -4.75]
+		},
+		"gui": {
+			"rotation": [90, 45, -90],
+			"translation": [0, 3.5, 0],
+			"scale": [0.8, 0.8, 0.8]
+		},
+		"head": {
+			"rotation": [-90, 45, 90],
+			"translation": [-7.5, -15.75, 4],
+			"scale": [1.75, 1.75, 1.75]
+		},
+		"fixed": {
+			"rotation": [0, -90, 0],
+			"translation": [8, 6.25, 0],
+			"scale": [2, 2, 2]
+		}
+	}
+}

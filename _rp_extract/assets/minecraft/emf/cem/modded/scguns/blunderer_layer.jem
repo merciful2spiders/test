@@ -1,0 +1,308 @@
+{
+	"credit": "Made with Blockbench",
+	"textureSize": [512, 512],
+	"models": [
+		{
+			"part": "root",
+			"id": "root",
+			"invertAxis": "xy",
+			"translate": [0, -24, 0],
+			"scale": 1,
+			"animations": [
+				{
+					"golemhead.rx": "head.rx",
+					"golemhead.ry": "head.ry",
+					"golemhead.rz": "head.rz",
+					"golemleft_leg.rx": "left_leg.rx",
+					"golemleft_leg.ry": "left_leg.ry",
+					"golemleft_leg.rz": "left_leg.rz",
+					"golemright_leg.rx": "right_leg.rx",
+					"golemright_leg.ry": "right_leg.ry",
+					"golemright_leg.rz": "right_leg.rz",
+					"no_rotate.rx": "-torso.rx"
+				}
+			]
+		},
+		{
+			"part": "right_arm",
+			"id": "right_arm",
+			"invertAxis": "xy",
+			"translate": [7.25, -33, 1.5],
+			"scale": 1,
+			"submodels": [
+				{
+					"id": "golemleft_arm",
+					"invertAxis": "xy",
+					"translate": [-9, 32, 0],
+					"boxes": [
+						{"coordinates": [-4, -23.5, -3, 4, 26, 6], "textureOffset": [208, 281]},
+						{"coordinates": [-6, -3.5, -4, 6, 7, 8], "textureOffset": [303, 244]}
+					]
+				}
+			]
+		},
+		{
+			"part": "left_arm",
+			"id": "left_arm",
+			"invertAxis": "xy",
+			"translate": [-7.25, -33, 1.5],
+			"scale": 1,
+			"submodels": [
+				{
+					"id": "golemright_arm",
+					"invertAxis": "xy",
+					"translate": [9, 32, 0],
+					"boxes": [
+						{"coordinates": [0, -23.5, -3, 4, 26, 6], "textureOffset": [188, 281]},
+						{"coordinates": [0, -3.5, -4, 6, 7, 8], "textureOffset": [303, 259]}
+					]
+				}
+			]
+		},
+		{
+			"part": "head",
+			"id": "head",
+			"invertAxis": "xy",
+			"translate": [0.2071, -32.25, 2],
+			"scale": 1
+		},
+		{
+			"part": "torso",
+			"id": "torso",
+			"invertAxis": "xy",
+			"translate": [0.5, -14, 1.5],
+			"scale": 1,
+			"submodels": [
+				{
+					"id": "golemhead",
+					"invertAxis": "xy",
+					"translate": [0, 36, 0],
+					"boxes": [
+						{"coordinates": [-4, 0, -7, 8, 4, 10], "textureOffset": [220, 209]},
+						{"coordinates": [2, 4, 1, 1, 8, 1], "textureOffset": [258, 224]}
+					]
+				},
+				{
+					"id": "golembody",
+					"invertAxis": "xy",
+					"translate": [0, 31, 0],
+					"boxes": [
+						{"coordinates": [-9, -7, -5, 18, 12, 11], "textureOffset": [146, 318]},
+						{"coordinates": [-8, 5, -3, 3, 2, 7], "textureOffset": [170, 308]},
+						{"coordinates": [-5, -7, -6, 10, 11, 1], "textureOffset": [193, 317]},
+						{"coordinates": [-4, 3, -5, 8, 2, 8], "textureOffset": [258, 211]},
+						{"coordinates": [-4, -6, -5, 8, 11, 8], "textureOffset": [189, 262]},
+						{"coordinates": [-7, -6, 3, 1, 10, 5], "textureOffset": [275, 237]},
+						{"coordinates": [6, -6, 3, 1, 10, 5], "textureOffset": [275, 237]},
+						{"coordinates": [-4.5, -12, -4, 9, 5, 7], "textureOffset": [294, 231]}
+					]
+				},
+				{
+					"id": "pillager",
+					"invertAxis": "xy",
+					"translate": [0, 13, 0],
+					"submodels": [
+						{
+							"id": "body",
+							"invertAxis": "xy",
+							"translate": [0, 24, 0],
+							"submodels": [
+								{
+									"id": "tit",
+									"invertAxis": "xy",
+									"translate": [0, -24, 4]
+								},
+								{
+									"id": "head2",
+									"invertAxis": "xy",
+									"translate": [0, -12, 0],
+									"boxes": [
+										{"coordinates": [-4, 0, -4, 8, 8, 8], "textureOffset": [0, 0]},
+										{"coordinates": [-4, 0, -4, 8, 8, 8], "textureOffset": [32, 0], "sizeAdd": 0.5}
+									]
+								}
+							]
+						}
+					]
+				},
+				{
+					"id": "no_rotate",
+					"invertAxis": "xy",
+					"translate": [-0.5, 14, -1.5],
+					"submodels": [
+						{
+							"id": "golemright_leg",
+							"invertAxis": "xy",
+							"translate": [-3.5, 4, 1.5],
+							"boxes": [
+								{"coordinates": [-3.5, -18, -3, 6, 21, 5], "textureOffset": [316, 128]}
+							]
+						},
+						{
+							"id": "golemleft_leg",
+							"invertAxis": "xy",
+							"translate": [4.5, 4, 1.5],
+							"boxes": [
+								{"coordinates": [-2.5, -18, -3, 6, 21, 5], "textureOffset": [293, 128]}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"part": "left_leg",
+			"id": "left_leg",
+			"invertAxis": "xy",
+			"translate": [-3.9667, -14, 5.1667],
+			"scale": 1
+		},
+		{
+			"part": "right_leg",
+			"id": "right_leg",
+			"invertAxis": "xy",
+			"translate": [3.9667, -14, 5.1667],
+			"scale": 1
+		},
+		{
+			"part": "cube_r10",
+			"id": "cube_r10",
+			"invertAxis": "xy",
+			"translate": [1, -24.1637, -5.3133],
+			"scale": 1
+		},
+		{
+			"part": "cube_r4",
+			"id": "cube_r4",
+			"invertAxis": "xy",
+			"translate": [5, -37.7, -0.75],
+			"scale": 1
+		},
+		{
+			"part": "cube_r15",
+			"id": "cube_r15",
+			"invertAxis": "xy",
+			"translate": [1, -24.2694, 4.149],
+			"scale": 1
+		},
+		{
+			"part": "cube_r5",
+			"id": "cube_r5",
+			"invertAxis": "xy",
+			"translate": [6, -37, -0.75],
+			"scale": 1
+		},
+		{
+			"part": "cube_r16",
+			"id": "cube_r16",
+			"invertAxis": "xy",
+			"translate": [1, -24.2694, 4.149],
+			"scale": 1
+		},
+		{
+			"part": "cube_r6",
+			"id": "cube_r6",
+			"invertAxis": "xy",
+			"translate": [1, -37.5, 1.25],
+			"scale": 1
+		},
+		{
+			"part": "cube_r17",
+			"id": "cube_r17",
+			"invertAxis": "xy",
+			"translate": [-9.9364, -18.6151, 0.5185],
+			"scale": 1
+		},
+		{
+			"part": "cube_r7",
+			"id": "cube_r7",
+			"invertAxis": "xy",
+			"translate": [1, -34.5, 1.25],
+			"scale": 1
+		},
+		{
+			"part": "cube_r18",
+			"id": "cube_r18",
+			"invertAxis": "xy",
+			"translate": [-10.25, -33.5, 1.5],
+			"scale": 1
+		},
+		{
+			"part": "cube_r11",
+			"id": "cube_r11",
+			"invertAxis": "xy",
+			"translate": [2.875, -23.5711, 11.6091],
+			"scale": 1
+		},
+		{
+			"part": "cube_r1",
+			"id": "cube_r1",
+			"invertAxis": "xy",
+			"translate": [0, -34.5, 2.25],
+			"scale": 1
+		},
+		{
+			"part": "cube_r12",
+			"id": "cube_r12",
+			"invertAxis": "xy",
+			"translate": [-2.875, -23.5711, 11.6091],
+			"scale": 1
+		},
+		{
+			"part": "cube_r2",
+			"id": "cube_r2",
+			"invertAxis": "xy",
+			"translate": [-6, -37, -0.75],
+			"scale": 1
+		},
+		{
+			"part": "cube_r13",
+			"id": "cube_r13",
+			"invertAxis": "xy",
+			"translate": [-2.4461, -29.377, 9.0209],
+			"scale": 1
+		},
+		{
+			"part": "cube_r3",
+			"id": "cube_r3",
+			"invertAxis": "xy",
+			"translate": [-5, -37.7, -0.75],
+			"scale": 1
+		},
+		{
+			"part": "cube_r14",
+			"id": "cube_r14",
+			"invertAxis": "xy",
+			"translate": [7.7863, -30.2995, 0.5689],
+			"scale": 1
+		},
+		{
+			"part": "cube_r19",
+			"id": "cube_r19",
+			"invertAxis": "xy",
+			"translate": [9.9364, -18.6151, 0.5185],
+			"scale": 1
+		},
+		{
+			"part": "cube_r8",
+			"id": "cube_r8",
+			"invertAxis": "xy",
+			"translate": [0, -31, -3.5],
+			"scale": 1
+		},
+		{
+			"part": "cube_r9",
+			"id": "cube_r9",
+			"invertAxis": "xy",
+			"translate": [0, -31.75, 1.5],
+			"scale": 1
+		},
+		{
+			"part": "cube_r20",
+			"id": "cube_r20",
+			"invertAxis": "xy",
+			"translate": [10.25, -33.5, 1.5],
+			"scale": 1
+		}
+	]
+}

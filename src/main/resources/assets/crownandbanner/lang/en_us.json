@@ -1,0 +1,13 @@
+{
+  "crownandbanner.configuration.title": "Crown and Banner Configs",
+  "crownandbanner.configuration.section.crownandbanner.common.toml": "Crown and Banner Configs",
+  "crownandbanner.configuration.section.crownandbanner.common.toml.title": "Crown and Banner Configs",
+  "crownandbanner.configuration.regionShift": "Territory Region Shift",
+  "crownandbanner.configuration.captureStep": "Capture Step",
+  "crownandbanner.configuration.strategicTickSeconds": "Strategic Tick Seconds",
+  "crownandbanner.configuration.conflictTickSeconds": "Conflict Tick Seconds",
+  "crownandbanner.configuration.squadSpawnRadius": "Squad Spawn Radius",
+  "crownandbanner.configuration.settlementClaimRadius": "Settlement Claim Radius",
+  "crownandbanner.configuration.maxPhysicalSquadSize": "Max Physical Squad Size",
+  "crownandbanner.configuration.squadTickInterval": "Squad Tick Interval"
+}

@@ -1,0 +1,106 @@
+{
+	"credit": "Made with Blockbench",
+	"textureSize": [64, 32],
+	"models": [
+		{
+			"part": "head",
+			"id": "head",
+			"invertAxis": "xy",
+			"translate": [0, -23, 0],
+			"scale": 1,
+			"boxes": [
+				{"coordinates": [-4, 25, -4, 8, 8, 8], "textureOffset": [0, 0], "sizeAdd": 1}
+			],
+			"animations": [
+				{
+					"left_arm2.rx": "if(is_riding , -0.5 , right_leg.rx) - (sin(age / 15) * 0.05)",
+					"left_arm2.ry": "left_arm.ry",
+					"left_arm2.rz": "((sin(age / 13) * 0.05) - 0.05) + left_arm.rz",
+					"right_arm2.rx": "if(is_riding , -0.5 , left_leg.rx) + (sin(age / 15) * 0.05)",
+					"right_arm2.ry": "right_arm.ry",
+					"right_arm2.rz": "-((sin(age / 13) * 0.05) - 0.05) + right_arm.rz"
+				}
+			]
+		},
+		{
+			"part": "right_arm",
+			"id": "right_arm",
+			"invertAxis": "xy",
+			"translate": [-5, -22, 0],
+			"scale": 1
+		},
+		{
+			"part": "left_leg",
+			"id": "left_leg",
+			"invertAxis": "xy",
+			"mirrorTexture": "u",
+			"translate": [1.9, -12, 0],
+			"scale": 1,
+			"boxes": [
+				{"coordinates": [-3.9, 0, -2, 4, 12, 4], "textureOffset": [0, 16], "sizeAdd": 1}
+			]
+		},
+		{
+			"part": "left_arm",
+			"id": "left_arm",
+			"invertAxis": "xy",
+			"translate": [5, -22, 0],
+			"scale": 1
+		},
+		{
+			"part": "right_leg",
+			"id": "right_leg",
+			"invertAxis": "xy",
+			"translate": [-1.9, -12, 0],
+			"scale": 1,
+			"boxes": [
+				{"coordinates": [-0.1, 0, -2, 4, 12, 4], "textureOffset": [0, 16], "sizeAdd": 1}
+			]
+		},
+		{
+			"part": "root",
+			"id": "root",
+			"invertAxis": "xy",
+			"translate": [0, -24, 0],
+			"scale": 1
+		},
+		{
+			"part": "hat",
+			"id": "hat",
+			"invertAxis": "xy",
+			"translate": [0, -23, 0],
+			"scale": 1,
+			"boxes": [
+				{"coordinates": [-4, 25, -4, 8, 8, 8], "textureOffset": [32, 0], "sizeAdd": 1.5}
+			]
+		},
+		{
+			"part": "body",
+			"id": "body",
+			"invertAxis": "xy",
+			"translate": [0, -24, 0],
+			"scale": 1,
+			"boxes": [
+				{"coordinates": [-4, 12, -2, 8, 12, 4], "textureOffset": [16, 16], "sizeAdd": 1}
+			],
+			"submodels": [
+				{
+					"id": "left_arm2",
+					"invertAxis": "xy",
+					"translate": [-5, 22, 0],
+					"boxes": [
+						{"coordinates": [-3, -10, -2, 4, 12, 4], "textureOffset": [40, 16], "sizeAdd": 1}
+					]
+				},
+				{
+					"id": "right_arm2",
+					"invertAxis": "xy",
+					"translate": [5, 22, 0],
+					"boxes": [
+						{"coordinates": [-1, -10, -2, 4, 12, 4], "textureOffset": [40, 16], "sizeAdd": 1}
+					]
+				}
+			]
+		}
+	]
+}
